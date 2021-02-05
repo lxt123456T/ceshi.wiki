@@ -1,1 +1,111 @@
-1111111111
+<DT><A HREF="https://www.layui.com/doc/" >layui开发使用文档 - 入门指南</A>
+        <DT><A HREF="https://www.kancloud.cn/manual/thinkphp5/118003" >序言 · ThinkPHP5.0完全开发手册 · 看云</A>
+        <DT><A HREF="https://blog.csdn.net/molaifeng/article/details/20628225" ADD_DATE="1559282462">使用php处理cas认证 - molaifeng的专栏 - CSDN博客</A>
+        <DT><A HREF="https://echarts.baidu.com/examples/" >ECharts Demo</A>
+        <DT><A HREF="https://blog.csdn.net/For_My_Own_Voice/article/details/50557051" ADD_DATE="1559282497">PHP 上传文件 Allowed memory size of 134217728 bytes exhausted - For_My_Own_Voice的博客 - CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/beyond__devil/article/details/53457849" ADD_DATE="1559282505">总结了下PHPExcel官方读取的几个例子 - beyond__devil的博客 - CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/anniu1122/p/6593522.html" ADD_DATE="1559282513">PHPExcel大文件块级别读取 速度快 减少占用资源 - ia22y - 博客园</A>
+        <DT><A HREF="https://www.cltphp.com/" >CLTPHP官网</A>
+        <DT><A HREF="https://blog.csdn.net/jinhwu/article/details/51940039" >PHP array_slice() 数组分页的实现方法 - jinhwu的博客 - CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/fei003/article/details/71140718" >利用php判断是否为手机端的方法 - 追梦-DREM - CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/sinat_35861727/article/details/73862991" >使用phpqrcode生成二维码 - 江南极客 - CSDN博客</A>
+        <DT><A HREF="https://www.helloweba.net/php/247.html" >使用PHP生成二维码_Helloweba</A>
+        <DT><A HREF="https://icomoon.io/app/#/select" >IcoMoon App - Icon Font, SVG, PDF &amp; PNG Generator</A>
+        <DT><A HREF="http://www.php.cn/html5-tutorial-356605.html" >详细介绍HTML5使用Audio标签实现歌词同步的效果-H5教程-PHP中文网</A>
+        <DT><A HREF="https://www.jianshu.com/p/d47efcbdf26c" >使用原生JavaScript制作一个漂亮的音乐播放器 - 简书</A>
+        <DT><A HREF="http://www.jq22.com/jquery-plugins%E6%96%87%E4%BB%B6%E6%A0%91-2-jq" >jQuery文件树插件</A>
+        <DT><A HREF="https://www.cnblogs.com/Chen-XiaoJun/p/6219880.html" >利用js刷新页面方法 - chenxj - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/everdayPHP/article/details/73811937" >php如何给pdf加上文字水印和图片水印 - 腾飞的鱼 - CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/woider/p/7003481.html" >PHP 实现 word/excel/ppt 转换为 PDF - woider - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/sangjinchao/article/details/78053545" >php office文件(word/excel/ppt)转pdf文件 - Xiaosang&#39;s blog - CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/cc-716/p/6244290.html" >php实现word转html文档的例子 - 尼古拉斯.爱码仕 - 博客园</A>
+        <DT><A HREF="https://justcoding.iteye.com/blog/2163069" >PHP利用FPDI 制作PDF 档案 （php合并pdf, php签名pdf） - Just Code - ITeye博客</A>
+        <DT><A HREF="https://www.cnblogs.com/wuhuacong/p/5814867.html" >基于Metronic的Bootstrap开发框架经验总结（14）--条码和二维码的生成及打印处理 - 伍华聪 - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/xuebing1995/article/details/74614896" >MySQL 50条必练查询语句 - 发呆的程序猿 - CSDN博客</A>
+        <DT><A HREF="https://echarts.baidu.com/echarts2/doc/example/loading.html#" >ECharts · Example</A>
+        <DT><A HREF="https://www.jianshu.com/p/f5359864fa4f" >ECharts绘制的图形保存为图片 - 简书</A>
+        <DT><A HREF="https://www.jb51.net/article/107290.htm" >cmd批量打开网页和关闭网页的批处理代码_DOS/BAT_脚本之家</A>
+        <DT><A HREF="http://534.sucaishui.com/Admin/User/index.html" >微信商城系统管理后台</A>
+        <DT><A HREF="https://www.cnblogs.com/longdaye/p/8001221.html" >史上最全的PHP正则表达式 - Jack小陈 - 博客园</A>
+        <DT><A HREF="http://www.php.cn/php-weizijiaocheng-405959.html" >php生成唯一订单号的5种方法-php教程-PHP中文网</A>
+        <DT><A HREF="https://www.cnblogs.com/allenclare/p/8622286.html" >Linux设置定时任务方法 - AllenClare - 博客园</A>
+        <DT><A HREF="http://jqweui.com/components#navbar" >jQuery WEUI</A>
+        <DT><A HREF="https://www.vaethink.com/doc/extra/deploy.html" >vaeThink开发使用文档-部署</A>
+        <DT><A HREF="https://blog.csdn.net/zel18296430852/article/details/80656143" >WAMP下配置https,希望对大家有所帮助. - zel18296430852的博客 - CSDN博客</A>
+        <DT><A HREF="http://api.map.baidu.com/lbsapi/getpoint/index.html" >拾取坐标系统</A>
+        <DT><A HREF="https://www.jb51.net/article/108763.htm" >vue.js开发环境安装教程_vue.js_脚本之家</A>
+        <DT><A HREF="https://blog.csdn.net/u012826174/article/details/80476780" >npm 安装vue开发环境时报错 - u012826174的博客 - CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/rolan1993/article/details/82691285" >微信小程序之callout自定义气泡 - Dreawer微信小程序联盟 - CSDN博客</A>
+        <DT><A HREF="https://alili.tech/archive/f7e892lvg2/" >Vue-cli3.0 + Element UI + ThinkPHP5.1 + RBAC权限 + 响应式的后台管理系统 | 前端大爆炸! - WEB BANG! BANG!! BANG!!!</A>
+        <DT><A HREF="https://github.com/lin-xin/vue-manage-system" >GitHub - lin-xin/vue-manage-system: The web management system solution based on Vue2 and Element UI.</A>
+        <DT><A HREF="http://openapidoc.jinritemai.com/documents/standard.html" >公告统一规范-文档</A>
+        <DT><A HREF="http://10.202.40.115:8080/gis-track/static/api.html" >GIS-LSS-TLOC微服务接口文档</A>
+        <DT><A HREF="https://sfcloud.sf-express.com/sfkvm/index2.html" >SFCloud首页</A>
+        <DT><A HREF="https://element.eleme.cn/#/zh-CN/component/installation" >组件 | Element</A>
+        <DT><A HREF="https://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1445241432">微信公众平台</A>
+        <DT><A HREF="http://localhost/phpmyadmin/" >phpMyAdmin</A>
+        <DT><A HREF="https://blog.csdn.net/GlatChen/article/details/79978875" >PHP正确进行AES加密解密的方法 - GlatChen的专栏 - CSDN博客</A>
+        <DT><A HREF="https://www.jianshu.com/p/c4aa460c2918" >使用PHPExcel导出数据时出现科学计数法问题 - 简书</A>
+        <DT><A HREF="https://antv.alipay.com/zh-cn/f2/3.x/demo/index.html#_%E7%82%B9%E5%9B%BE" >F2 Demos - AntV</A>
+        <DT><A HREF="https://www.yiovo.com/index/document/index" >萤火商城在线文档</A>
+        <DT><A HREF="http://kms.sf-express.com/KMS/kmshome/index.action?moduleName=kmshome" >KM首页</A>
+        <DT><A HREF="https://blog.csdn.net/think_of_/article/details/80514859" >element-ui中table-column中template下元素不更新 - THINK_OF_的博客 - CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/u011010407/article/details/84542204" >Element UI table表格组建，列宽度自适应文本 - Zq - CSDN博客</A>
+        <DT><A HREF="https://panjiachen.github.io/vue-element-admin-site/zh/guide/#%E5%89%8D%E5%BA%8F%E5%87%86%E5%A4%87" >介绍 | vue-element-admin</A>
+        <DT><A HREF="https://www.php.cn/blog/detail/6307.html" >PHP将HTML表格导出为Excel文件 | PHP | 萝卜温的博客-php中文网博客系统</A>
+        <DT><A HREF="https://www.csdn.net/gather_23/MtTaAg5sMDEzOS1ibG9n.html" >【vue 后台session过期】 - CSDN</A>
+        <DT><A HREF="https://github.com/mgbq/nx-admin/" >GitHub - mgbq/nx-admin: 👍 A magical 🐮 ⚔ vue admin，记得star</A>
+        <DT><A HREF="https://www.php.cn/php-notebook-169350.html" >PHP调用C#开发的dll类库方法，-php手册-PHP中文网</A>
+        <DT><A HREF="https://blog.csdn.net/luochuan/article/details/8807276" >windows环境PHP调用DotNetZipLib处理zip64文件 - 步知道 - CSDN博客</A>
+        <DT><A HREF="http://100.100.1.2/auth/login/?next=/" >Jumpserver</A>
+        <DT><A HREF="https://blog.csdn.net/zhangrouzhu/article/details/80986082" >Apache设置反向代理 - zhangrouzhu的博客 - CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/tomatoto/p/9594638.html" >Vue+ElementUI实现文件的下载与上传 - 番茄芥末饼 - 博客园</A>
+        <DT><A HREF="https://www.cnblogs.com/burningc/p/8794584.html" >CURL方式使用代理访问网站 - Burning_Ice - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/netuser1937/article/details/53738774" >禁用Apache的Options和Trace方法 - netuser1937的博客 - CSDN博客</A>
+        <DT><A HREF="http://www.pianshen.com/article/1911295301/" >Apache的Track/trace请求漏洞修补（关闭其请求类型并测试是否关闭） - 程序员大本营</A>
+        <DT><A HREF="https://github.com/nick-bai/laychat" >GitHub - nick-bai/laychat: layIM+workerman+thinkphp5的webIM即时通讯系统 V2.0</A>
+        <DT><A HREF="https://github.com/shmilylbelva/webim" >GitHub - shmilylbelva/webim: 基于环信webim+layim的web网页即时通讯</A>
+        <DT><A HREF="https://www.cnblogs.com/zhengdongdong/p/9603382.html" >php截取特定字符前面和后面的内容 - 小东2008 - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/smm188/article/details/54743822" >PHP 利用 Apache OpenOffice 将word、excel转为pdf - smm188的博客 - CSDN博客</A>
+        <DT><A HREF="https://xueyuanjun.com/post/2#bkmrk-laravel%E5%AE%89%E8%A3%85%E5%8C%85" >学院相关-Laravel学院提供的相关资源下载 | 学院君(原Laravel学院）</A>
+        <DT><A HREF="http://servicedesk.sf-express.com/lapq/" >本地管理员账号密码查询</A>
+        <DT><A HREF="https://www.updateweb.cn/zwfec/item-186.html" >PHP 之Swoole - 老人笑了,笑少年的莽撞</A>
+        <DT><A HREF="https://blog.51cto.com/hfreeze/1559363" >XAMPP启动、停止、重启等常用命令-冰仔-51CTO博客</A>
+        <DT><A HREF="https://www.cnblogs.com/daxuan/p/9848109.html" >编译安装swoole（整理） - daxuan0307 - 博客园</A>
+        <DT><A HREF="https://www.bookstack.cn/read/Hyperf-1.1.1/pool.md" >其它组件 - 连接池 - 《Hyperf v1.1.1 开发文档》 - 书栈网 · BookStack</A>
+        <DT><A HREF="https://blog.csdn.net/hanlicun/article/details/79185157" >PHP 多线程的使用 - hanlicun的博客</A>
+        <DT><A HREF="https://blog.csdn.net/woyaoshengzhang/article/details/86594627" >在vue-cli2中使用bootstrap，cli3安装jq_woyaoshengzhang的博客-CSDN博客</A>
+        <DT><A HREF="https://baijiahao.baidu.com/s?id=1613946893411582653&wfr=spider&for=pc" >MySQL - binlog日志简介及设置</A>
+        <DT><A HREF="https://www.jianshu.com/p/3d2c7b5d2b1d" >mysql数据恢复，使用binlog配置恢复未备份数据 - 简书</A>
+        <DT><A HREF="http://www.zuimoban.com/php/php/7734.html" >php之x-www-form-urlencoded方式Post提交数据_php教程_php教程_最模板</A>
+        <DT><A HREF="https://gitee.com/jaguarjack/catchAdmin" >catchAdmin: 基于 thinkphp6.0 和 ant design pro vue 的开发，采用前后端分离模式，Api 端模块解耦化，极易扩展。论坛交流</A>
+        <DT><A HREF="https://bbs.huaweicloud.com/blogs/134945" >华为云服务器小教程~ _云博客_云社区-华为云</A>
+        <DT><A HREF="https://blog.csdn.net/qq_40115330/article/details/103380636" >vue 项目中 获取本周、本月、本机、本年的第一天_JavaScript_qq_40115330的博客-CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/xiangsj/p/9280818.html" >vue 获取时间戳对象转换为日期格式 - James2019 - 博客园</A>
+        <DT><A HREF="https://blog.junphp.com/details/168.jsp?page=1" >Docker下PHP安装gd库扩展 - 小黄牛博客</A>
+        <DT><A HREF="https://www.nuomiphp.com/Article/detail/id/74.html" >docker 的官方PHP镜像 如何修改 php.ini 配置 - 糯米PHP问答社区</A>
+        <DT><A HREF="https://blog.csdn.net/luanpeng825485697/article/details/80921390" >docker教程,dockerfile教程_运维_全栈工程师开发手册（原创）(腾讯内推)-CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/Cynthia_Wiki/article/details/98598713" >Browserslist: caniuse-lite is outdated. Please run next command `npm update caniuse-lite browserslis_JavaScript_Cynthia_Wiki的博客-CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/yuwen1995/p/10969209.html" >升级vue项目中的element-ui的版本 - 玉文 - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/FANKYIXUN/article/details/84099343" >Element导航菜单自定义样式_JavaScript_FANKYIXUN的博客-CSDN博客</A>
+        <DT><A HREF="https://blog.csdn.net/gaokcl/article/details/82814134" >Redis安装与配置（ Windows10 ）_数据库_gaokcl的博客-CSDN博客</A>
+        <DT><A HREF="https://devcloud.huaweicloud.com/" >https://devcloud.huaweicloud.com</A>
+        <DT><A HREF="https://blog.csdn.net/weixin_34354945/article/details/86360073" >菜鸟打印组件-文档_weixin_34354945的博客-CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/micro-chen/p/8421582.html" >菜鸟云打印接入Demo - 特洛伊-Micro - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/qq_25252769/article/details/89449331" >H5实现打印电子面单（淘宝菜鸟物流）_网络_你好！刘斩仙-CSDN博客</A>
+        <DT><A HREF="https://www.cnblogs.com/liuxianan/p/js-excel.html" 
+            >如何使用JavaScript实现纯前端读取和导出excel文件 - 我是小茗同学 - 博客园</A>
+        <DT><A HREF="https://blog.csdn.net/m0_43432638/article/details/89087755" >mysql将两张表合并为一张表_数据库_m0_43432638的博客-CSDN博客</A>
+        <DT><A HREF="https://github.com/dnyz520/careyshop-admin" >GitHub - dnyz520/careyshop-admin: 基于ThinkPHP5和Vue的高性能前后端分离商城后台管理框架系统</A>
+        <DT><A HREF="https://www.jianshu.com/p/4bf007885116" >Kafka的架构原理，你真的理解吗？ - 简书</A>
+        <DT><A HREF="https://blog.csdn.net/weixin_43968043/article/details/88993787" >vue element表格多选框根据条件显示隐藏_weixin_43968043的博客-CSDN博客_element table 多选隐藏列</A>
+        <DT><A HREF="https://www.zuimoban.com/php/php/3879.html" >解决ecshop在PHP7 环境的兼容性问题_php教程_php教程_最模板</A>
+        <DT><A HREF="https://www.processon.com/diagrams" >ProcessOn - 我的文件</A>
+        <DT><A HREF="http://10.211.8.63:4201/#/zh-CN/component/card" ADD_DATE="1600413193">组件 | EpdUI</A>
+        <DT><A HREF="http://10.211.8.63:4200/#/quickstart" ADD_DATE="1600413220">Epd Weapp</A>
+<DT><A HREF="https://blog.csdn.net/bianenhui91/article/details/107326049/" >华为云OBS配合laravel文件上传解决composer安装时候与框架依赖冲突问题_bianenhui91的专栏-CSDN博客</A>
+<DT><A HREF="https://gitee.com/jeaxnew/huaweicloud-sdk-php-obs" >小蒋同学/huaweicloud-sdk-php-obs - 码云 - 开源中国</A>
+<DT><A HREF="https://www.cnblogs.com/doui/p/7239000.html?utm_source=itdadao&utm_medium=referral" >·基于thinkphp5.0和百度编辑器UMeditor 跨域上传图片实现 - 逗逗ilove - 博客园</A>
+<DT><A HREF="https://blog.csdn.net/LoveEate/article/details/107976322?utm_medium=distribute.pc_relevant_download.none-task-blog-searchfrombaidu-5.nonecase&depth_1-utm_source=distribute.pc_relevant_download.none-task-blog-searchfrombaidu-5.nonecas" >前端 华为OBS 上传图片和查看图片_LoveEate的博客-CSDN博客</A>
+<DT><A HREF="http://unp-admin.sit.sf-express.com/admin-web/main/index" >统一通知平台</A>
+<DT><A HREF="http://amazeui.shopxo.net/css/button/" >CSS - Button | Amaze UI</A>
