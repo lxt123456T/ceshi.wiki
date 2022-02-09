@@ -109,3 +109,41 @@
 <DT><A HREF="https://blog.csdn.net/LoveEate/article/details/107976322?utm_medium=distribute.pc_relevant_download.none-task-blog-searchfrombaidu-5.nonecase&depth_1-utm_source=distribute.pc_relevant_download.none-task-blog-searchfrombaidu-5.nonecas" >前端 华为OBS 上传图片和查看图片_LoveEate的博客-CSDN博客</A>
 <DT><A HREF="http://unp-admin.sit.sf-express.com/admin-web/main/index" >统一通知平台</A>
 <DT><A HREF="http://amazeui.shopxo.net/css/button/" >CSS - Button | Amaze UI</A>
+<DT><A HREF="https://www.makeapie.com/explore.html#sort=rank~timeframe=all~author=all" ADD_DATE="1618303043" >echarts案例</A>
+            <DT><A HREF="https://tool.lu/timestamp/" ADD_DATE="1618471522" >时间戳(Unix timestamp)转换工具 - 在线工具</A>
+            <DT><A HREF="https://github.com/chuzhixin/vue-admin-beautiful" ADD_DATE="1619075048" >chuzhixin/vue-admin-beautiful: 🚀🚀🚀vue3,vue3.0,vue,vue3.x,vue.js,vue后台管理,admin,vue-admin,vue-element-admin,ant-design，vue-admin-beautiful-pro,vab admin pro,vab admin plus主线版本基于element-plus、element-ui、ant-design-vue三者并行开发维护，同时支持电脑，手机，平板，切换分支查看不同的vue版本，element-plus版本已发布(vue3,vue3.0,vue,vue3.x,vue.js)程序无国界，但程序员有国界，中国国家尊严不容挑衅，如果您在特殊时期继续购买HM、耐克、阿迪达斯等品牌那么您将无权继续使用Vab</A>
+            <DT><A HREF="https://www.debug8.com/php/t_9438.html" ADD_DATE="1619166621">校验数组中是否有重复值</A>
+            <DT><A HREF="https://blog.csdn.net/weixin_30619101/article/details/98141589?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-1&spm=1001.2101.3001.4242" ADD_DATE="1620370623" >菜鸟打印组件-文档_weixin_30619101的博客-CSDN博客</A>
+            <DT><A HREF="https://lin-xin.gitee.io/example/work/#/icon" ADD_DATE="1624858865" >vue-manage-system | vue后台管理系统</A>
+            <DT><A HREF="https://blog.csdn.net/qq_38381336/article/details/77943319" ADD_DATE="1629883588" >(4条消息) PHP生成随机或者唯一字符串_学新通博客-CSDN博客_php生成随机字符串</A>
+            <DT><A HREF="https://tech.souyunku.com/?p=49115" ADD_DATE="1630564691">JetBrains 全家桶 2021，2020，暴力破解新招 - 无限重置，一劳永逸-搜云库</A>
+            <DT><A HREF="https://www.w3school.com.cn/sql/sql_alter.asp" ADD_DATE="1631869458" >SQL ALTER TABLE 语句</A>
+            <DT><A HREF="https://gitee.com/heyingmin/vueadmin" ADD_DATE="1634267532" >寒塘冷月/vueadmin</A>
+            <DT><A HREF="https://www.bbsmax.com/A/amd0aymDzg/" ADD_DATE="1635846928">微信小程序：设置页面计时自动跳转</A>
+            <DT><A HREF="https://www.cnblogs.com/pansidong/p/11217943.html" ADD_DATE="1636338867" >微信小程序之对象转化为数组 - 盘思动 - 博客园</A>
+            <DT><A HREF="https://www.cnblogs.com/tao-1/p/10150151.html" ADD_DATE="1637834128" >经典51道SQL查询练习题 - 顶级幻想 - 博客园</A>
+            <DT><A HREF="https://www.cnblogs.com/zewutest/p/13895187.html" ADD_DATE="1638178618" >Burp_suite安装及使用教程(专业版) - 停泊2019 - 博客园</A>
+            <DT><A HREF="https://gitee.com/xmo/MineAdmin?_from=gitee_search#https://gitee.com/link?target=https%3A%2F%2Fdemo.mineadmin.com" ADD_DATE="1639734547" >MineAdmin: 🎉🌈🔥MineAdmin是基于Hyperf框架 和 SCUI（Element UI）开发的前后端分离权限管理系统。</A>
+            <DT><A HREF="https://open.taobao.com/doc.htm?docId=107014&docType=1" ADD_DATE="1640590688" >菜鸟打印</A>
+            <DT><A HREF="https://cloudprint.cainiao.com/print/templates.htm?spm=a2d1a.8196749.0.0.2cd584c4Ti4FUV&_lang=zh_CN" ADD_DATE="1640675052" >淘宝面单设计</A>
+            <DT><A HREF="https://demo2.joolun.com/index" ADD_DATE="1641292425" >JooLun微信管理系统</A>
+            <DT><A HREF="http://vue.ruoyi.vip/system/menu" ADD_DATE="1641292480" >菜单管理 - 若依管理系统</A>
+            <DT><A HREF="http://vue.catchadmin.com/#/system/config" ADD_DATE="1641292497" >配置管理 - CatchAdmin管理系统</A>
+            <DT><A HREF="https://el-admin.vip/" ADD_DATE="1641870531" >EL-ADMIN 在线文档</A>
+            <DT><A HREF="https://cloud.tencent.com/document/product/1110/36839" ADD_DATE="1642576374" >验证码 快速入门 - 文档中心 - 腾讯云</A>
+            <DT><A HREF="https://www.cnblogs.com/zhangyezi/p/14919461.html" ADD_DATE="1643190920" >vue在项目中调用腾讯云的滑动验证码的详细教程 - 叶子0321～ - 博客园</A>
+            <DT><A HREF="https://blog.csdn.net/qq_17613195/article/details/84589615" ADD_DATE="1643272852" >(17条消息) RSA非对称加密，前端JS加密，后端PHP解密_shaobohong的博客-CSDN博客_js php 对称加密</A>
+<DT><A HREF="https://developers.weixin.qq.com/doc/offiaccount/Getting_Started/Overview.html" ADD_DATE="1618303723" >微信公众平台开发概述 | 微信开放文档</A>
+            <DT><A HREF="http://amazeui.shopxo.net/css/button/" ADD_DATE="1618303664"> Amaze UI</A>
+            <DT><A HREF="https://www.kancloud.cn/manual/thinkphp5/118003" ADD_DATE="1618221106" >序言 · ThinkPHP5.0完全开发手册 · 看云</A>
+            <DT><A HREF="https://element.eleme.io/#/zh-CN/component/icon" ADD_DATE="1618221275" >组件 | Element</A>
+            <DT><A HREF="https://mp.weixin.qq.com/" ADD_DATE="1622709428" >微信公众平台</A>
+            <DT><A HREF="https://github.com/livelyPeng/pl-table" ADD_DATE="1627985468" >pl-table</A>
+            <DT><A HREF="https://xuliangzhan_admin.gitee.io/vxe-table/#/table/grid/toolbarIcon" ADD_DATE="1630051737" >vxe-table 3.0+ (Stable)</A>
+            <DT><A HREF="http://datav.jiaminghi.com/guide/" ADD_DATE="1636699568" >大屏DataV</A>
+            <DT><A HREF="https://hyperf.wiki/2.2/#/" ADD_DATE="1638337173" >Hyperf</A>
+            <DT><A HREF="https://www.cnblogs.com/yinzhengjie2020/p/12210867.html" ADD_DATE="1639043941" >使用Oracle VM VirtualBox创建虚拟机教程 - JasonYin2020 - 博客园</A>
+            <DT><A HREF="https://www.cnblogs.com/yinzhengjie2020/p/12213066.html" ADD_DATE="1639043951" >使用Oracle VM VirtualBox安装CentOS 7.6操作系统 - JasonYin2020 - 博客园</A>
+            <DT><A HREF="https://wiki.hyperfcms.com/#/zh-cn/logger" ADD_DATE="1639705629" >日志</A>
+            <DT><A HREF="https://wiki.hyperfcms.com/#/" ADD_DATE="1639705642" >HyperfCMS</A>
+            <DT><A HREF="https://www.iconfont.cn/" ADD_DATE="1642665399" >iconfont-阿里巴巴矢量图标库</A>
